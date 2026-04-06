@@ -1,0 +1,47 @@
+header {
+    background-color: gray;
+    text-align: center;
+    color: white;
+}
+
+nav {
+    font-size: 5vh;
+    height: 10vh;
+}
+
+a {
+    color: brown;
+}
+
+main {
+    text-align: center;
+}
+
+.text {
+    font-size: 5vh;
+}
+
+p {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+section {
+    text-align: left;
+    padding-left: 75vh;
+}
+ol {
+    padding-left: 10vh;
+}
+
+body {
+    background-color: bisque;
+}
+
+footer {
+    background-color: gray;
+    text-align: center;
+}
+
+ul {
+    text-align: left;
+}

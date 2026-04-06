@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h2>Cadastro</h2>
+    <form action="#" method="post">
+
+        <label for="nome_usuario">Nome:</label>
+        <input type="text" name="nome" id="nome_usuario">
+
+        <br><br>
+        <label for="contato_usuario">Número de telefone:</label>
+        <input type="number" name="tel" id="contato_usuario">
+
+        <br><br>
+        <label for="email_usuario">E-mail:</label>
+        <input type="email" name="email" id="email_usuario">
+
+        <p>Localidade:</p>
+
+        <input type="radio" name="localidade" id="cidade_usuario_1">
+        <label for="cidade_usuario_1">Porto Alegre</label>
+        <br>
+        <input type="radio" name="localidade" id="cidade_usuario_2">
+        <label for="cidade_usuario_2">Viamão</label>
+        <br>
+        <input type="radio" name="localidade" id="cidade_usuario_3">
+        <label for="cidade_usuario_3">Canoas</label>
+        <br>
+
+        <p>Onde viveria?</p>
+
+        <input type="checkbox" name="gloria" id="gloria">
+        <label for="gloria">Gloria</label>
+        <br>
+        <input type="checkbox" name="teresopolis" id="teresopolis">
+        <label for="teresopolis">Teresopolis</label>
+        <br>
+
+        <p>Cursos:</p>
+
+        <select name="curso" id="curso">
+            <option value="#" disabled selected hidden>Selecione o Curso</option>
+            <option value="dev_web">Dev. Web</option>
+            <option value="ia">IA</option>
+            <option value="ti">TI</option>
+        </select><br><br>
+
+        <label for="feedback">Sugestões</label>
+        <br>
+
+        <textarea name="feedback" id="feedback" required minlength="67" cols="30" rows="10" placeholder="Deixe seu 67"></textarea>
+
+        <br><br>
+        <input type="submit" value="Salvar">
+    </form>
+</body>
+</html>

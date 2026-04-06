@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Monoton&display=swap');
+
+body {
+    background-color: aqua;
+}
+
+h1 {
+    text-align: center;
+
+}
+
+p {
+    font-family: "Monoton";
+}
+
+.monoton-regular {
+    font-family: "Monoton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }

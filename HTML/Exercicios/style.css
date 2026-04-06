@@ -1,0 +1,14 @@
+body {
+    text-align: center;
+}
+
+header {
+    background-color: gray;
+    text-align: center;
+    color: white;
+}
+
+nav {
+    font-size: 5vh;
+    height: 10vh;
+}
